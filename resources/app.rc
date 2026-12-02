@@ -1,4 +1,5 @@
 #include "resource.h"
+#include "version.h"
 
 1 24 "app.manifest"
 
@@ -8,3 +9,32 @@ IDI_APP_48     ICON "../assets/icon48x48.ico"
 IDI_APP_32     ICON "../assets/icon32x32.ico"
 IDI_SMALL      ICON "../assets/icon16x16.ico"
 IDI_WIDGET     ICON "../assets/claudecode.ico"
+
+1 VERSIONINFO
+FILEVERSION APP_VERSION_BIN
+PRODUCTVERSION APP_VERSION_BIN
+FILEFLAGSMASK 0x3F
+FILEFLAGS 0x0
+FILEOS 0x40004
+FILETYPE 0x1
+FILESUBTYPE 0x0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "NicoAvanzDev"
+      VALUE "FileDescription", "Claudometer - Claude usage taskbar widget"
+      VALUE "FileVersion", APP_VERSION_STR
+      VALUE "InternalName", "claudometer"
+      VALUE "LegalCopyright", "MIT License"
+      VALUE "OriginalFilename", "claudometer.exe"
+      VALUE "ProductName", "Claudometer"
+      VALUE "ProductVersion", APP_VERSION_STR
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

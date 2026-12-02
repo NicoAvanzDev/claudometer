@@ -32,6 +32,12 @@ The release binary is `target/release/claudometer.exe`.
 
 Download the latest Windows installer from the [GitHub Releases page](https://github.com/NicoAvanzDev/claudometer/releases/latest).
 
+Each release also ships the standalone `claudometer-<version>-x64.exe` and a `SHA256SUMS.txt` (the hashes are repeated in the release notes), so the installed `claudometer.exe` can be checked without unpacking the installer. Both binaries carry a GitHub build provenance attestation:
+
+```powershell
+gh attestation verify .\claudometer-1.6.2-x64.exe --repo NicoAvanzDev/claudometer
+```
+
 The Windows installer is built with [Inno Setup 6](https://jrsoftware.org/isinfo.php).
 
 ```powershell
