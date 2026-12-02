@@ -2,7 +2,7 @@
 #define MyAppPublisher "NicoAvanzDev"
 #define MyAppExeName "claudometer.exe"
 #ifndef MyAppVersion
-#define MyAppVersion "1.6.2"
+#define MyAppVersion "1.6.3"
 #endif
 
 [Setup]
